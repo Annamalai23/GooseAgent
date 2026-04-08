@@ -1,0 +1,9 @@
+# Node / tooling
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Editor config
+.vscode/
+.idea/
